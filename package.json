@@ -3,8 +3,8 @@
   "version": "0.3.0",
   "private": true,
   "devDependencies": {
-    "@biomejs/biome": "2.6.7",
-    "@playwright/test": "1.65.0",
+    "@biomejs/biome": "2.6.9",
+    "@playwright/test": "1.65.1",
     "@swc/core": "1.16.22",
     "@swissquote/crafty": "1.31.0",
     "@swissquote/crafty-preset-postcss": "1.31.0",
@@ -29,5 +29,5 @@
     "lint:js": "yarn lint:js:format && yarn lint:js:check",
     "lint:css": "crafty cssLint --fix --preset recommended src/css/theme_daux_singlepage/*.scss src/css/theme_daux/*.scss"
   },
-  "packageManager": "yarn@4.18.1"
+  "packageManager": "yarn@4.19.0"
 }

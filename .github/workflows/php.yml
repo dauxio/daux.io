@@ -112,7 +112,7 @@ jobs:
     - name: SonarQube Cloud Auth
       uses: SonarSource/sonarqube-auth-action@b372e2c2930aadfcc4f4399446da1e12772709ad # v1.2
     - name: SonarCloud Scan
-      uses: SonarSource/sonarqube-scan-action@e805d875275f728fac1885b413934be6d7c63f65 # v8.4.1
+      uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8.5.1
       with:
         args: >
           -Dsonar.host.url=https://sonarcloud.io
