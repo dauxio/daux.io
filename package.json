@@ -3,9 +3,9 @@
   "version": "0.3.0",
   "private": true,
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "@playwright/test": "1.65.2",
-    "@swc/core": "1.16.22",
+    "@biomejs/biome": "2.6.11",
+    "@playwright/test": "1.66.0",
+    "@swc/core": "1.16.31",
     "@swissquote/crafty": "1.31.0",
     "@swissquote/crafty-preset-postcss": "1.31.0",
     "@swissquote/crafty-runner-gulp": "1.31.0",
