@@ -1,6 +1,6 @@
-FROM composer:2.11.3 AS composer
+FROM composer:2.11.4 AS composer
 
-FROM php:8.6.0
+FROM php:8.6.1
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends libicu-dev git unzip \
