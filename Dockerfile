@@ -3,9 +3,9 @@ FROM composer:2.11.4 AS composer
 FROM php:8.6.1
 
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends libicu-dev git unzip \
+    && apt-get install -y --no-install-recommends libicu-dev libonig-dev git unzip \
     && docker-php-ext-configure intl \
-    && docker-php-ext-install intl \
+    && docker-php-ext-install intl mbstring \
     && rm -rf /var/lib/apt/lists/*
 
 RUN mkdir /daux && mkdir /build
