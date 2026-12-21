@@ -207,6 +207,17 @@ class GeneratorTest extends TestCase
         $this->assertEquals('<xml...>', file_get_contents($generated->getFile()));
     }
 
+    public function testSearchIndexTextIsPlainText()
+    {
+        $generator = new Generator($this->getDaux());
+
+        $sanitize = new \ReflectionMethod($generator, 'sanitize');
+
+        $html = '<h1>R&amp;D</h1><p>Use <code>a &lt; b</code> and &quot;quotes&quot; &#39;here&#39;</p>';
+
+        $this->assertSame('R&D Use a < b and "quotes" \'here\'', $sanitize->invoke($generator, $html));
+    }
+
     protected function getDaux($moreConfig = [])
     {
         $root = vfsStream::setup('root', null, [
