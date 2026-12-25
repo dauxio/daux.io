@@ -29,6 +29,14 @@ body {
     color: var(--color-text);
 }
 
+@media (max-width: 768px) {
+    // On small screens the page itself scrolls, its background must cover the whole content
+    body {
+        height: auto;
+        min-height: 100%;
+    }
+}
+
 .Columns__left {
     background-color: var(--sidebar-background);
 }
