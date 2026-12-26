@@ -33,20 +33,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@biomejs/biome@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/biome@npm:2.6.11"
+"@biomejs/biome@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/biome@npm:2.6.12"
   dependencies:
-    "@biomejs/cli-android-arm64": "npm:2.6.11"
-    "@biomejs/cli-android-x64": "npm:2.6.11"
-    "@biomejs/cli-darwin-arm64": "npm:2.6.11"
-    "@biomejs/cli-darwin-x64": "npm:2.6.11"
-    "@biomejs/cli-linux-arm64": "npm:2.6.11"
-    "@biomejs/cli-linux-arm64-musl": "npm:2.6.11"
-    "@biomejs/cli-linux-x64": "npm:2.6.11"
-    "@biomejs/cli-linux-x64-musl": "npm:2.6.11"
-    "@biomejs/cli-win32-arm64": "npm:2.6.11"
-    "@biomejs/cli-win32-x64": "npm:2.6.11"
+    "@biomejs/cli-android-arm64": "npm:2.6.12"
+    "@biomejs/cli-android-x64": "npm:2.6.12"
+    "@biomejs/cli-darwin-arm64": "npm:2.6.12"
+    "@biomejs/cli-darwin-x64": "npm:2.6.12"
+    "@biomejs/cli-linux-arm64": "npm:2.6.12"
+    "@biomejs/cli-linux-arm64-musl": "npm:2.6.12"
+    "@biomejs/cli-linux-x64": "npm:2.6.12"
+    "@biomejs/cli-linux-x64-musl": "npm:2.6.12"
+    "@biomejs/cli-win32-arm64": "npm:2.6.12"
+    "@biomejs/cli-win32-x64": "npm:2.6.12"
   dependenciesMeta:
     "@biomejs/cli-android-arm64":
       optional: true
@@ -70,76 +70,76 @@ __metadata:
       optional: true
   bin:
     biome: bin/biome
-  checksum: 10c0/46388f83afe07d91bfd4e5c83e21bc3c44bc2294d3e09b5b83d67877ed4a2f7ebb67220c8bacb17f56ec2dabdb1bd2baf5a141040b306dcc14486c6921d41168
+  checksum: 10c0/e291645f48265ca0d35732cc1a2398caeb32c65d50325936eb9865320319bcd9d57260929cbaa491950e15c5cd49724c92709f88842148831e07286a30fe54c2
   languageName: node
   linkType: hard
 
-"@biomejs/cli-android-arm64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-android-arm64@npm:2.6.11"
+"@biomejs/cli-android-arm64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-android-arm64@npm:2.6.12"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-android-x64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-android-x64@npm:2.6.11"
+"@biomejs/cli-android-x64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-android-x64@npm:2.6.12"
   conditions: os=android & cpu=x64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-darwin-arm64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-darwin-arm64@npm:2.6.11"
+"@biomejs/cli-darwin-arm64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-darwin-arm64@npm:2.6.12"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-darwin-x64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-darwin-x64@npm:2.6.11"
+"@biomejs/cli-darwin-x64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-darwin-x64@npm:2.6.12"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-arm64-musl@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-linux-arm64-musl@npm:2.6.11"
+"@biomejs/cli-linux-arm64-musl@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-linux-arm64-musl@npm:2.6.12"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-arm64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-linux-arm64@npm:2.6.11"
+"@biomejs/cli-linux-arm64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-linux-arm64@npm:2.6.12"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-x64-musl@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-linux-x64-musl@npm:2.6.11"
+"@biomejs/cli-linux-x64-musl@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-linux-x64-musl@npm:2.6.12"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@biomejs/cli-linux-x64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-linux-x64@npm:2.6.11"
+"@biomejs/cli-linux-x64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-linux-x64@npm:2.6.12"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@biomejs/cli-win32-arm64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-win32-arm64@npm:2.6.11"
+"@biomejs/cli-win32-arm64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-win32-arm64@npm:2.6.12"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@biomejs/cli-win32-x64@npm:2.6.11":
-  version: 2.6.11
-  resolution: "@biomejs/cli-win32-x64@npm:2.6.11"
+"@biomejs/cli-win32-x64@npm:2.6.12":
+  version: 2.6.12
+  resolution: "@biomejs/cli-win32-x64@npm:2.6.12"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -278,117 +278,117 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@playwright/test@npm:1.66.0":
-  version: 1.66.0
-  resolution: "@playwright/test@npm:1.66.0"
+"@playwright/test@npm:1.66.1":
+  version: 1.66.1
+  resolution: "@playwright/test@npm:1.66.1"
   dependencies:
-    playwright: "npm:1.66.0"
+    playwright: "npm:1.66.1"
   bin:
     playwright: cli.js
-  checksum: 10c0/506a1a4d4edced164783399aa92238cd71bca78ad8d420f29c2cdb4708ca670709e87f3ba31902fb9fc018060170d3fb0afc3e809531295cbdb92812ad853433
+  checksum: 10c0/4b1f0bb01762a97bd96c1d83e425a90537dd116ce0322439d1ba005525733cee1a05ab54f8a68f76b00a264ec5177e46b276028a6a002f7e2c31154afd61cb95
   languageName: node
   linkType: hard
 
-"@swc/core-darwin-arm64@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core-darwin-arm64@npm:1.16.31"
+"@swc/core-darwin-arm64@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core-darwin-arm64@npm:1.16.32"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@swc/core-darwin-x64@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core-darwin-x64@npm:1.16.31"
+"@swc/core-darwin-x64@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core-darwin-x64@npm:1.16.32"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm-gnueabihf@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core-linux-arm-gnueabihf@npm:1.16.31"
+"@swc/core-linux-arm-gnueabihf@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core-linux-arm-gnueabihf@npm:1.16.32"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm64-gnu@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core-linux-arm64-gnu@npm:1.16.31"
+"@swc/core-linux-arm64-gnu@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core-linux-arm64-gnu@npm:1.16.32"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm64-musl@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core-linux-arm64-musl@npm:1.16.31"
+"@swc/core-linux-arm64-musl@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core-linux-arm64-musl@npm:1.16.32"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@swc/core-linux-ppc64-gnu@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core-linux-ppc64-gnu@npm:1.16.31"
+"@swc/core-linux-ppc64-gnu@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core-linux-ppc64-gnu@npm:1.16.32"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-s390x-gnu@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core-linux-s390x-gnu@npm:1.16.31"
+"@swc/core-linux-s390x-gnu@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core-linux-s390x-gnu@npm:1.16.32"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-x64-gnu@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core-linux-x64-gnu@npm:1.16.31"
+"@swc/core-linux-x64-gnu@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core-linux-x64-gnu@npm:1.16.32"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-x64-musl@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core-linux-x64-musl@npm:1.16.31"
+"@swc/core-linux-x64-musl@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core-linux-x64-musl@npm:1.16.32"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@swc/core-win32-arm64-msvc@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core-win32-arm64-msvc@npm:1.16.31"
+"@swc/core-win32-arm64-msvc@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core-win32-arm64-msvc@npm:1.16.32"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@swc/core-win32-ia32-msvc@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core-win32-ia32-msvc@npm:1.16.31"
+"@swc/core-win32-ia32-msvc@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core-win32-ia32-msvc@npm:1.16.32"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@swc/core-win32-x64-msvc@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core-win32-x64-msvc@npm:1.16.31"
+"@swc/core-win32-x64-msvc@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core-win32-x64-msvc@npm:1.16.32"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@swc/core@npm:1.16.31":
-  version: 1.16.31
-  resolution: "@swc/core@npm:1.16.31"
+"@swc/core@npm:1.16.32":
+  version: 1.16.32
+  resolution: "@swc/core@npm:1.16.32"
   dependencies:
-    "@swc/core-darwin-arm64": "npm:1.16.31"
-    "@swc/core-darwin-x64": "npm:1.16.31"
-    "@swc/core-linux-arm-gnueabihf": "npm:1.16.31"
-    "@swc/core-linux-arm64-gnu": "npm:1.16.31"
-    "@swc/core-linux-arm64-musl": "npm:1.16.31"
-    "@swc/core-linux-ppc64-gnu": "npm:1.16.31"
-    "@swc/core-linux-s390x-gnu": "npm:1.16.31"
-    "@swc/core-linux-x64-gnu": "npm:1.16.31"
-    "@swc/core-linux-x64-musl": "npm:1.16.31"
-    "@swc/core-win32-arm64-msvc": "npm:1.16.31"
-    "@swc/core-win32-ia32-msvc": "npm:1.16.31"
-    "@swc/core-win32-x64-msvc": "npm:1.16.31"
+    "@swc/core-darwin-arm64": "npm:1.16.32"
+    "@swc/core-darwin-x64": "npm:1.16.32"
+    "@swc/core-linux-arm-gnueabihf": "npm:1.16.32"
+    "@swc/core-linux-arm64-gnu": "npm:1.16.32"
+    "@swc/core-linux-arm64-musl": "npm:1.16.32"
+    "@swc/core-linux-ppc64-gnu": "npm:1.16.32"
+    "@swc/core-linux-s390x-gnu": "npm:1.16.32"
+    "@swc/core-linux-x64-gnu": "npm:1.16.32"
+    "@swc/core-linux-x64-musl": "npm:1.16.32"
+    "@swc/core-win32-arm64-msvc": "npm:1.16.32"
+    "@swc/core-win32-ia32-msvc": "npm:1.16.32"
+    "@swc/core-win32-x64-msvc": "npm:1.16.32"
     "@swc/counter": "npm:^0.1.3"
     "@swc/types": "npm:^0.1.28"
   peerDependencies:
@@ -421,7 +421,7 @@ __metadata:
   peerDependenciesMeta:
     "@swc/helpers":
       optional: true
-  checksum: 10c0/612cc26a713a77fd4c427af776ab28ffbfa957fdf4aebbe20b9c6fa1db7174629a29b0b20ce06731e18910e71d2a3dd720eceb501294975458494a0b20fd6383
+  checksum: 10c0/101ae72f2fd8aaf06553dfbe7ab79ed6a6f51a545b030f776ab5fd5e9f68fe4feead63a80db936e12e610b7c0ea1bca42fa0f356af82e7039e25500ae897f7ac
   languageName: node
   linkType: hard
 
@@ -1627,9 +1627,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "daux.io@workspace:."
   dependencies:
-    "@biomejs/biome": "npm:2.6.11"
-    "@playwright/test": "npm:1.66.0"
-    "@swc/core": "npm:1.16.31"
+    "@biomejs/biome": "npm:2.6.12"
+    "@playwright/test": "npm:1.66.1"
+    "@swc/core": "npm:1.16.32"
     "@swissquote/crafty": "npm:1.31.0"
     "@swissquote/crafty-preset-postcss": "npm:1.31.0"
     "@swissquote/crafty-runner-gulp": "npm:1.31.0"
@@ -2305,23 +2305,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.66.0":
-  version: 1.66.0
-  resolution: "playwright-core@npm:1.66.0"
+"playwright-core@npm:1.66.1":
+  version: 1.66.1
+  resolution: "playwright-core@npm:1.66.1"
   bin:
     playwright-core: cli.js
-  checksum: 10c0/10db7b6261ce140aed0be988c7d461e7c07b3d280f3a1c8b2c08c9fc8adb95ac3b4a211c6a43be1b84f2f373c9fff6a7d43c7df90dd08ae60dc2bdef99a1af5d
+  checksum: 10c0/756f1267b1f2d280dce04b21779852c4f39654f42da74270fa3123145a732c44077574f204f7bbc979e54fac8a75ebbf884372b5e1885f07fc2f763b66d55d9b
   languageName: node
   linkType: hard
 
-"playwright@npm:1.66.0":
-  version: 1.66.0
-  resolution: "playwright@npm:1.66.0"
+"playwright@npm:1.66.1":
+  version: 1.66.1
+  resolution: "playwright@npm:1.66.1"
   dependencies:
-    playwright-core: "npm:1.66.0"
+    playwright-core: "npm:1.66.1"
   bin:
     playwright: cli.js
-  checksum: 10c0/5d1747bb6f1a51cd0b684ee2f9cdd78c4146e166a9e2619066c66b14fbfc76d15faa4bd744c02ca16a3a9d4e4c39c1541e1d6cc84c37116dbaf25d6c68678932
+  checksum: 10c0/e1083bd9909303333a81b134ed51b11d0f8c8784cc3a5625103b0f7c0eb182bdd67802367c8270680de857e63dc52b809016d4a998f480c1ca8f1334bf112456
   languageName: node
   linkType: hard
 
