@@ -151,7 +151,9 @@ class Generator implements \Todaymade\Daux\Format\Base\Generator, LiveGenerator
             $text
         );
 
-        $text = trim(preg_replace('/\s+/', ' ', strip_tags($text)));
+        // The page content is HTML, the search index holds plain text: "&amp;" must be indexed and shown as "&"
+        $text = html_entity_decode(strip_tags($text), ENT_QUOTES | ENT_HTML5, 'UTF-8');
+        $text = trim(preg_replace('/\s+/', ' ', $text));
 
         // Sometimes strings are detected as invalid UTF-8 and json_encode can't treat them
         // iconv can fix those strings
